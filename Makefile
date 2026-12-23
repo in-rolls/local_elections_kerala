@@ -26,3 +26,8 @@ data-summary:
 	$(PY) -m local_elections_kerala.build.release summary
 
 check: lint test verify
+
+.PHONY: year-first
+OUT ?= dist/year-first
+year-first:
+	python3 -m local_elections.tools.export_state_catalog "$(OUT)" .
