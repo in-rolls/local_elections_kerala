@@ -138,7 +138,7 @@ Checks run the linter, the SEC regression tests, and a comparison of every publi
 
 Gaurav Sood. *Kerala Local Election Data*. Version 1.0. Harvard Dataverse. [doi:10.7910/DVN/0IUQO1](https://doi.org/10.7910/DVN/0IUQO1).
 
-[CITATION.cff](CITATION.cff) follows the deposited dataset's registered authorship and version. Also record the repository commit when using these derived exports. Contact: [contact@gsood.com](mailto:contact@gsood.com).
+[CITATION.cff](CITATION.cff) follows the deposited dataset's registered authorship and version. Also record the repository commit when using these derived exports.
 
 ## License
 
