@@ -31,7 +31,7 @@
   "input_sha256": {
     "data/release/elected_members_2010_2020.parquet": "e94e3988abede6b1cfe5de723a5d499f0b5adf0533cfdf03b435939e05cc0c20",
     "data/build/sec/modern/2020_vote_leader_comparison.parquet": "10ed8ee44d60d7351d5187aac26b5084e9ac49a34f2c0803e78df2bb86ffb649",
-    "data/raw/secondary/farzzn/manifest.json": "bf5cabef6204182d52f7478850dbdfcb1bf7495589848efff81be0fa52d6cca6"
+    "data/raw/secondary/farzzn/manifest.json": "c51db0ef00a50b11cf2b718fdd79e21ffde580d159cf2ae97d840ff91e573c7a"
   },
   "output_sha256": {
     "boundary_supported_links.parquet": "f5d6addfab9731da30487f016ebcff07ccd2326765543d10176d670ebed4a305",

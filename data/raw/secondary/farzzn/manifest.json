@@ -36,7 +36,7 @@
     "sha256": "019242c180104c6b9c8eb5c6b4cfa90170ff2d30644bd1622b0c69ca683456be"
   },
   {
-    "path": "data/raw/secondary/farzzn/README.md",
+    "path": "data/raw/secondary/farzzn/upstream_documentation.md",
     "source_url": "https://raw.githubusercontent.com/Farzzn/ElectionDataScapping/fa12d39aaacc842370b5674dc8ef59befaea30a3/README.md",
     "source_commit": "fa12d39aaacc842370b5674dc8ef59befaea30a3",
     "source_path": "README.md",
