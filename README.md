@@ -165,7 +165,7 @@ and record type. The `path` is relative to the export. The `source_table` is
 relative to this repository. See this repository's source descriptions for coverage.
 
 Run `make year-first OUT=/path/to/new-directory` with the national
-`local_elections` package on the Python path. Use Python 3.12+ and the national
+`local_elections` package on the Python path. Use Python 3.14+ and the national
 PyArrow pin (23.0.1). For a source checkout, set
 `PYTHONPATH=/path/to/local_elections/src` before running Make.
 The export runs offline and requires a new output directory.
